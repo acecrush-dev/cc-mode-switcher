@@ -30,9 +30,11 @@ Older versions: browse [all releases](https://github.com/leochan007/cc-mode-swit
    unsigned `.dmg` itself as damaged. Clear the quarantine attribute first,
    **then** re-open:
 
+   ::: danger Run this BEFORE double-clicking the `.dmg`
    ```bash
-   <span style="color:red">xattr -cr /Users/xxx/Downloads/CC-Mode-Switcher-x.x.x-arm64.dmg</span>
+   xattr -cr /Users/xxx/Downloads/CC-Mode-Switcher-x.x.x-arm64.dmg
    ```
+   :::
 
    Replace `xxx` with your username and `x.x.x` with the version you downloaded.
    After this, double-click the `.dmg` again and proceed with step 1.

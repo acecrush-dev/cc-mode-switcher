@@ -28,9 +28,11 @@
 3. **提示"已损坏，无法打开"？** 部分 macOS 版本会把未签名的 `.dmg` 直接判定为
    损坏。先清除隔离属性，再重新打开：
 
+   ::: danger 双击 `.dmg` 之前先执行
    ```bash
-   <span style="color:red">xattr -cr /Users/xxx/Downloads/CC-Mode-Switcher-x.x.x-arm64.dmg</span>
+   xattr -cr /Users/xxx/Downloads/CC-Mode-Switcher-x.x.x-arm64.dmg
    ```
+   :::
 
    把 `xxx` 换成你的用户名、`x.x.x` 换成实际下载的版本号。执行后再次双击 `.dmg`，
    按第 1 步继续即可。
