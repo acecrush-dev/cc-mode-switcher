@@ -13,6 +13,7 @@
 | 003 | — | **done** @ 2026-08-20(随 005 落地) | src/main/config.ts 反引号转义;落进 005 T1/T2/T8 重写一并处理。**源文件未进入 git 历史(本地 untracked → 旧惯例 git rm 后无法恢复);仅索引留痕** |
 | 004 | — | **done** @ 2026-08-20 | `cc_default_cwd` localStorage 单源 + `selectDirectory({purpose,defaultCwd})` IPC + 4 步决策链(explicit > defaultCwd > history > first-run)+ 设置页卡片;验证留待 e2e。**源文件未进入 git 历史(本地 untracked → 旧惯例 git rm 后无法恢复);仅索引留痕** |
 | 005 | [`archive/005-delivery-contract-v2.md`](./archive/005-delivery-contract-v2.md) | **archived** @ 2026-08-20 | .cc-delivery 契约 v2 落地:plans/ 库 + 当期工单 + status.md 协议锁 + worker_output.md 结构化回执 + planner 路径限定写权限;T5–T7 演练留给用户端 e2e |
+| 006 | [`006-docs-install-tips-macos-xattr.md`](./006-docs-install-tips-macos-xattr.md) | **in_progress** @ 2026-08-27 | download 页 en/zh macOS 小节增补「已损坏」xattr -cr 红字提示(danger 容器 + span 红字 + .app 兜底命令) |
 | — | [`archive/feedbacks/001-implementation-notes.md`](./archive/feedbacks/001-implementation-notes.md) | **archived** @ 2026-08-19 | 001 实现笔记随 001 同步退役 |
 
 排序规则:索引序号 = `plans/archive/005-delivery-contract-v2.md §3.4` 中的"优先级 = 索引排序,不加字段"。新增 plan 永远取下一个未占用 NNN(无补号、无重排)。
