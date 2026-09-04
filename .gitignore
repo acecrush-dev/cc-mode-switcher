@@ -144,3 +144,5 @@ vite.config.ts.timestamp-*
 release
 .DS_Store
 .cc-delivery
+plans
+.claude
