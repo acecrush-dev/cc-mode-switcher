@@ -93,7 +93,8 @@ function sqShellSafe(s: string): string {
 /** Build the array of `claude` flag arguments (already shell-safe quoted) */
 function claudeArgs(role: RoleConfig, systemPromptContent: string): string[] {
   const args: string[] = []
-  args.push(`--setting-sources ${sq('')}`) // disable default settings sources
+  // args.push(`--setting-sources ${sq('')}`) // disable default settings sources
+  args.push(`--setting-sources project`) // disable default settings sources
   args.push(`--settings ${dqArg('$CC_MS_SETTINGS_FILE')}`)
   if (systemPromptContent.trim()) {
     args.push(`--system-prompt '${sqShellSafe(systemPromptContent)}'`)
