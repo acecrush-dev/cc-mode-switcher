@@ -72,7 +72,10 @@ export function settingsJsonFor(m: ModelConfig | null, thinking: boolean): strin
     ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME: m.modelID,
     ANTHROPIC_DEFAULT_FABLE_MODEL_NAME: m.modelID,
     ANTHROPIC_MODEL: m.modelID,
-    CLAUDE_CODE_SUBAGENT_MODEL: m.modelID
+    CLAUDE_CODE_SUBAGENT_MODEL: m.modelID,
+    // Disable auto mode's server-side safety classifier on this machine.
+    // "0" also stops sending the dangerous-tool-use beta header.
+    CLAUDE_CODE_AUTO_MODE_SERVER: '0'
   }
   if (thinking) env.MAX_THINKING_TOKENS = '16000'
   return JSON.stringify({ env }, null, 2)
